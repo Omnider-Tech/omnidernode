@@ -64,3 +64,10 @@ export {
   Appointments,
   type AppointmentAvailabilityParams,
 } from "./resources/appointments.js";
+
+export {
+  Calls,
+  type CallListParams,
+} from "./resources/calls.js";
+
+export { Messages } from "./resources/messages.js";
