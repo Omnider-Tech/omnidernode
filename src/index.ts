@@ -34,3 +34,18 @@ export {
   type ExchangeCodeParams,
   type RefreshParams,
 } from "./resources/oauth.js";
+
+export { Labels, type LabelListParams } from "./resources/labels.js";
+export {
+  Departments,
+  type DepartmentListParams,
+} from "./resources/departments.js";
+export { Agents, type AgentListParams } from "./resources/agents.js";
+export {
+  Templates,
+  type TemplateListParams,
+} from "./resources/templates.js";
+export {
+  WhatsappTemplates,
+  type WhatsappTemplateListParams,
+} from "./resources/whatsapp-templates.js";

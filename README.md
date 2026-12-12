@@ -83,3 +83,14 @@ refresh                                            → POST /oauth/token (refres
 ```
 
 Empty API key is allowed to bootstrap OAuth. Store `code_verifier` and `state` until the callback; then call `exchangeCode`.
+
+## Catalog resources (GET)
+
+| Method | HTTP |
+|--------|------|
+| `labels.list` | `GET /labels` |
+| `departments.list` | `GET /departments` |
+| `agents.list` | `GET /agents` |
+| `templates.list` / `retrieve` | `GET /templates`, `GET /templates/:id` |
+| `whatsappTemplates.list` / `retrieve` | `GET /whatsapp-templates`, `GET /whatsapp-templates/:id` |
+
