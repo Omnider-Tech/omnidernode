@@ -78,3 +78,10 @@ export {
   type EmailFindParams,
   type EmailMessagesParams,
 } from "./resources/emails.js";
+
+export {
+  Conversations,
+  type ConversationListParams,
+  type ConversationFindParams,
+  type ConversationMessagesParams,
+} from "./resources/conversations.js";
