@@ -49,3 +49,8 @@ export {
   WhatsappTemplates,
   type WhatsappTemplateListParams,
 } from "./resources/whatsapp-templates.js";
+
+export {
+  Campaigns,
+  type CampaignListParams,
+} from "./resources/campaigns.js";
