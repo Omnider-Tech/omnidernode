@@ -1,0 +1,37 @@
+{
+  "name": "@omnider/node",
+  "version": "0.1.0",
+  "description": "Official Node.js / TypeScript SDK for the Omnider REST API",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test test/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "omnider",
+    "api",
+    "sdk",
+    "rest"
+  ],
+  "homepage": "https://omnider.com",
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

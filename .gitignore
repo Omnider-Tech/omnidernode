@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.idea/
+.vscode/
+.DS_Store
+npm-debug.log*
+
+# Local secrets — never commit
+.env
+.env.local
+.env.*.local
+*.pem
+*.p12
+credentials.json

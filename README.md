@@ -1,0 +1,75 @@
+# @omnider/node
+
+Official Node.js / TypeScript SDK for the Omnider REST API.
+
+## Requirements
+
+- Node.js **20+**
+- npm 9+ / pnpm / yarn
+
+## Install
+
+```bash
+npm install @omnider/node
+```
+
+## Quick start
+
+```ts
+import { OmniderClient } from "@omnider/node";
+
+const omnider = new OmniderClient(process.env.OMNIDER_API_KEY ?? "od_...");
+
+// GET /contacts
+const list = await omnider.contacts.list({ page: 1, search: "Ayşe" });
+
+// GET /contacts/find
+const found = await omnider.contacts.find({ phone: "905551112233" });
+
+// POST /contacts
+const created = await omnider.contacts.create({
+  channel_id: "...",
+  phone: "905551112233",
+  name: "Ayşe Yılmaz",
+});
+
+// PUT /contacts/:id
+await omnider.contacts.update(created.data.id as string, { lead_status: "interested" });
+
+// PUT /contacts/update
+await omnider.contacts.upsert({
+  filter: { phone: "905551112233", channel_id: "..." },
+  payload: { name: "Ayşe Yılmaz" },
+});
+```
+
+Auth: `Authorization: Bearer <token>` and `X-API-Token` (same value).  
+Base URI default: `https://rest.omnider.com`.
+
+Responses are JSON objects (`Record` / plain objects), matching the REST envelope (`success`, `data`, `meta`, …).
+
+## Contacts API surface
+
+| Method | HTTP |
+|--------|------|
+| `contacts.list` | `GET /contacts` |
+| `contacts.find` | `GET /contacts/find` |
+| `contacts.retrieve` | `GET /contacts/:id` |
+| `contacts.create` | `POST /contacts` |
+| `contacts.capture` | `POST /contacts/capture` |
+| `contacts.update` | `PUT /contacts/:id` |
+| `contacts.upsert` | `PUT /contacts/update` |
+
+## Develop
+
+```bash
+npm install
+npm test
+```
+
+## Package
+
+| Field | Value |
+|-------|-------|
+| npm | `@omnider/node` |
+| License | MIT |
