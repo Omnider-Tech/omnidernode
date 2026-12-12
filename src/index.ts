@@ -54,3 +54,8 @@ export {
   Campaigns,
   type CampaignListParams,
 } from "./resources/campaigns.js";
+
+export {
+  Channels,
+  type ChannelListParams,
+} from "./resources/channels.js";

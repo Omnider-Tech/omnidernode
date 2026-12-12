@@ -96,3 +96,5 @@ Empty API key is allowed to bootstrap OAuth. Store `code_verifier` and `state` u
 
 
 `campaigns.list` → `GET /campaigns` (`page`, `search`, `channel_id`, `status`, `is_active`).
+
+`channels.list` / `connection` → `GET /channels`, `GET /channels/:id/connection`.
