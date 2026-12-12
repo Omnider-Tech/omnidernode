@@ -71,3 +71,10 @@ export {
 } from "./resources/calls.js";
 
 export { Messages } from "./resources/messages.js";
+
+export {
+  Emails,
+  type EmailListParams,
+  type EmailFindParams,
+  type EmailMessagesParams,
+} from "./resources/emails.js";
